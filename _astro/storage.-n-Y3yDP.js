@@ -1,0 +1,1 @@
+var e={};function t(t){if(e[t])return e[t];try{let e=JSON.parse(localStorage.getItem(`i8-`+t)||`[]`);return Array.isArray(e)?e:[]}catch{return[]}}function n(t,n){e[t]=n;try{localStorage.setItem(`i8-`+t,JSON.stringify(n))}catch{}}export{n,t};
